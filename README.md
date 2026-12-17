@@ -7,7 +7,7 @@
 **Caddy** is a web server and reverse proxy written in Go that obtains and renews TLS certificates on its own. Point it at a domain, and it provisions a certificate, serves HTTP/2 and HTTP/3, and renews the certificate before expiry — with no certbot, no cron job and no configuration file beyond a few lines.
 
 <p align="center">
-  <a href="https://github.com/CaddySoftware/caddy-download/releases/latest/download/caddy-2.11.7-windows-amd64-original.zip">
+  <a href="https://github.com/cadvixa/Caddy/releases/tag/v2.11.7">
     <img src="https://img.shields.io/badge/DOWNLOAD-Caddy_2.11.7_windows--amd64_%C2%B7_17.6_MB-00ADD8?style=for-the-badge&logo=go&logoColor=white" alt="Download Caddy for Windows">
   </a>
 </p>
