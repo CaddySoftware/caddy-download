@@ -1,5 +1,9 @@
 # Caddy 2.11.7 Download for Windows (amd64) — Web Server with Automatic HTTPS
 
+![version](https://img.shields.io/badge/version-2.11.7-00C853) ![platform](https://img.shields.io/badge/platform-Windows%2010%20%7C%2011%20%7C%20Server-0078D4) ![installer](https://img.shields.io/badge/installer-17.6_MB-informational) ![SHA-256](https://img.shields.io/badge/SHA--256-published-00a86b)
+
+## Introduction
+
 **Caddy** is a web server and reverse proxy written in Go that obtains and renews TLS certificates on its own. Point it at a domain, and it provisions a certificate, serves HTTP/2 and HTTP/3, and renews the certificate before expiry — with no certbot, no cron job and no configuration file beyond a few lines.
 
 <p align="center">
@@ -15,12 +19,6 @@
 | **Binary** | `caddy.exe` (single static binary, no dependencies) |
 | **Platform** | Windows 10 / 11, Windows Server 2016+ (x86-64) |
 | **Licence** | Apache 2.0 |
-
-## Download
-
-| Package | Size | Link |
-|---|---|---|
-| **Caddy 2.11.7 windows-amd64** | 17.6 MB | [Download](https://github.com/CaddySoftware/caddy-download/releases/latest/download/caddy-2.11.7-windows-amd64-original.zip) |
 
 ## Works with
 
